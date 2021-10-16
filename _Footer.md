@@ -1,1 +1,1 @@
-If a problem occurs, just create a bug report :beetle: or start a discussion :)
+If a problem occurs, just create a bug report or start a discussion :)
