@@ -1,4 +1,4 @@
-<img align="right" width="20%" src="https://github.com/patbec/Sinedo/blob/master/src/Sinedo/wwwroot/images/clouds.svg" alt="Clouds"/>
+<img align="right" width="30%" src="https://github.com/patbec/Sinedo/blob/master/src/Sinedo/wwwroot/images/clouds.svg" alt="Clouds"/>
 
 # Sinedo
 
