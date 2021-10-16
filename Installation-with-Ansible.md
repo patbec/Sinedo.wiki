@@ -71,7 +71,7 @@ Use [this page to create a password](https://approsto.com/sha-generator/) or use
 }
 ```
 
-**files/sinedo.service**
+**files/sinedo.service** (Sample)
 
 Replace the `patbec` value with your username.
 ```
